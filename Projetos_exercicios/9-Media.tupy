@@ -1,0 +1,16 @@
+real Nota
+
+ler(Nota)
+
+se Nota >= 7.0 e Nota <= 10.0:
+    escrever("Aprovado")
+    
+senão se Nota >= 5.0 e Nota < 7.0:
+    escrever("Recuperação")
+
+senão se Nota < 5.0 e Nota >= 0.0:
+    escrever("Reprovado")
+    
+senão:
+    escrever("Insira uma nota Válida")
+    

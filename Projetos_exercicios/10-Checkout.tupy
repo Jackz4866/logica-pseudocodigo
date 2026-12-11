@@ -1,0 +1,19 @@
+real Valor_C
+real Valor_D
+
+ler(Valor_C)
+
+se Valor_C > 100.0:
+    Valor_D <- Valor_C * 0.9
+
+senao se Valor_C <= 100.0 e Valor_C >= 0.0:
+    Valor_D <- Valor_C * 0.95
+
+senao:
+    escrever("não é possivel valores negativos")
+    
+
+escrever("O valor original é "+Valor_C +", com desconto é: " + Valor_D)
+
+
+

@@ -1,0 +1,17 @@
+lógico A 
+lógico B 
+
+ler(A)
+ler(B)
+
+se A=verdadeiro e B=verdadeiro:
+    escrever("Ambos são verdadeiros")
+
+senão se A=falso e B=falso:
+    escrever("Ambos são falsos")
+
+senão se A=verdadeiro e B=falso:
+    escrever("Somente A verdadeiro")
+senao:
+    escrever("Somente B verdadeiro")
+    

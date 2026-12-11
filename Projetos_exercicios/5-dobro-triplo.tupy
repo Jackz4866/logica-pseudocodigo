@@ -1,0 +1,12 @@
+real A 
+real B 
+
+ler(A)
+
+se A < 0.00:
+    B <- A*3
+    escrever(B)
+
+senão:
+    B <- A*2 
+    escrever(B)

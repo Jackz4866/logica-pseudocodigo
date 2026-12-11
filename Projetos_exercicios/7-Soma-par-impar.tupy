@@ -1,0 +1,12 @@
+inteiro A 
+inteiro B 
+ler(A)
+
+se A mod 2 != 0:
+    B <- A+8 
+    escrever("O numero: "+ A + " é impar, " + "Resultado " + B)
+senão:
+    B <- A+5
+    escrever("O numero: "+ A + " é par, " + "Resultado " + B)
+    
+    

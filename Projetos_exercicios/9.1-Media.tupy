@@ -1,0 +1,21 @@
+#Declaração de variável 
+real Nota
+
+ler(Nota)
+
+#Condição para aprovar um aluno 
+se Nota >= 7.0 e Nota <= 10.0:
+    escrever("Aprovado")
+
+#Condição de       variável para a recuperação do aluno 
+senão se Nota >= 5.0 e Nota <=7.0:
+    escrever("Recuperação")
+
+#Condição para reprovar o aluno 
+senão se Nota < 5.0 e Nota >= 0.0:
+    escrever("Reprovado")
+
+#Validação de dados para inserir notas de 0 a 10 para a aprovação do aluno    
+senão:
+    escrever("Insira uma nota Válida")
+    
